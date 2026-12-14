@@ -1,0 +1,10 @@
+writeLines(
+  c(
+    "PGHOST=localhost",
+    "PGPORT=5432",
+    "PGDATABASE=Pacitan",
+    "PGUSER=postgres",
+    "PGPASSWORD=Nabilla49"
+  ),
+  ".env"
+)
